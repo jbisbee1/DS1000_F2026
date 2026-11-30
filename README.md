@@ -139,7 +139,7 @@ Each team builds a poster from its Content Spec and submits it as a PDF on Brigh
 | Communication | 1 | Team | Is the empirical argument clear, coherent, and easy to follow? |
 | **Total** | **15** | | |
 
-**[How you will be graded: the full student guide to this rubric](https://www.jamesbisbee.com/DS1000_F2026/Project/defense_rubric.html)** describes each score level, the questions you may be asked, and how to prepare.
+**[How you will be graded: the full student guide to this rubric](https://www.jamesbisbee.com/DS1000_F2026/Project/defense_rubric.html)** describes each score level, the questions you may be asked, and how to prepare. A one-page **[printable rubric handout](https://www.jamesbisbee.com/DS1000_F2026/Project/defense_rubric_handout.pdf)** summarizes it.
 
 A strong defense should be able to move clearly through the full empirical argument: **What are you trying to learn? → How did you turn that question into data? → What did you do? → What did you find? → What else could explain it? → What does the evidence warrant believing?**
 
@@ -153,7 +153,7 @@ There are no individual extra-credit assignments in this course. The grading str
 
 - [EC 1: From Sketch to Result](https://github.com/jbisbee1/DS1000_F2026/blob/main/Homeworks/ds1000_hw_ec1_f2026.Rmd) (due 12/01): run your analysis, compare it with your EDB 5 sketch, and update your Content Spec.
 - [EC 2: Stress-Test Your Result](https://github.com/jbisbee1/DS1000_F2026/blob/main/Homeworks/ds1000_hw_ec2_f2026.Rmd) (due 12/04): run one check of your strongest alternative explanation.
-- [EC 3: Defense Rehearsal](https://github.com/jbisbee1/DS1000_F2026/blob/main/Homeworks/ds1000_hw_ec3_f2026.Rmd) (due 12/06): answer the grader's questions on your own and drill with the Project Builder.
+- [EC 3: Defense Rehearsal](https://github.com/jbisbee1/DS1000_F2026/blob/main/Homeworks/ds1000_hw_ec3_f2026.Rmd) (due 12/06): answer the grader's questions on your own and drill with the [DS 1000 Project Builder](https://chatgpt.com/plugins/Plugin_dfdbafdb0ebc8191869a4b5dfc67507a).
 
 *[Back to ToC](#table-of-contents)*
 

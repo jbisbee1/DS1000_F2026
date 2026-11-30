@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project Defense Rubric</title>
+<style>
+  @page { size: letter; margin: 0.5in; }
+  * { box-sizing: border-box; }
+  body { font-family: "Fira Sans", "Segoe UI", Helvetica, Arial, sans-serif; color: #1f2a2c; background: #fff;
+         font-size: 10pt; line-height: 1.32; margin: 0 auto; max-width: 7.5in; padding: 16px; }
+  @media print { body { padding: 0; } }
+  header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 3px solid #eb811b; padding-bottom: 4px; margin-bottom: 8px; }
+  h1 { font-size: 17pt; margin: 0; color: #23373b; }
+  .meta { font-size: 9pt; color: #555; text-align: right; }
+  h2 { font-size: 11.5pt; color: #23373b; margin: 12px 0 4px; }
+  p { margin: 4px 0; }
+  .brief { background: #eef1f2; border-left: 4px solid #23373b; padding: 6px 10px; margin: 6px 0 10px; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { border: 1px solid #b9c3c5; padding: 4px 6px; vertical-align: top; text-align: left; }
+  th { background: #23373b; color: #fff; font-weight: 600; }
+  .rubric td.crit { width: 21%; font-weight: 600; }
+  .rubric td.crit span { display: block; font-weight: 400; font-size: 8.5pt; color: #555; }
+  .rubric td.lv { width: 79%; }
+  .lv div { margin: 1px 0; padding-left: 30px; text-indent: -30px; }
+  .lv b.s { display: inline-block; width: 30px; text-indent: 0; color: #b35d0c; }
+  .rubric tr.ind td { background: #fdf3e7; }
+  .total td { font-weight: 700; background: #f4f6f6; }
+  .note { font-size: 9pt; }
+  .page2 { break-before: page; }
+  .chain td:first-child { width: 4%; text-align: center; font-weight: 700; color: #b35d0c; }
+  .chain td:nth-child(2) { width: 36%; font-weight: 600; }
+  ul.check { list-style: none; padding-left: 0; margin: 4px 0; }
+  ul.check li { padding-left: 20px; position: relative; margin: 3px 0; }
+  ul.check li::before { content: ""; position: absolute; left: 0; top: 2px; width: 11px; height: 11px; border: 1.5px solid #23373b; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .cols ul { margin: 2px 0; padding-left: 16px; list-style: none; }
+  .cols li { position: relative; }
+  .cols li::before { content: "\2022"; position: absolute; left: -12px; color: #b35d0c; }
+  footer { margin-top: 10px; font-size: 8.5pt; color: #555; border-top: 1px solid #ccc; padding-top: 4px; }
+  @media (max-width: 600px) { .cols { grid-template-columns: 1fr; } body { font-size: 11pt; } }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Project Defense: The Rubric</h1>
+  <div class="meta">DS 1000 · Fall 2026 · Prof. Bisbee<br>Defenses 12/07 and 12/09</div>
+</header>
+
+<div class="brief">
+<b>The defense.</b> Your team presents <b>once</b>, at an assigned <b>monitor</b> and time (posted on Brightspace). Your files are loaded from your Brightspace submission (due <b>12/05, 11:59 PM</b>); no laptop needed. <b>10 minutes, one grader:</b> a 2-minute walkthrough by the team, then questions to <b>each of you by name</b>, about any part of the project. You can't use AI or notes, apart from what's on your poster.
+</div>
+
+<table class="rubric">
+  <tr><th>Criterion</th><th>Score levels</th></tr>
+  <tr>
+    <td class="crit">Question, concepts &amp; evidence<span>2 points · team · LO1, LO2</span></td>
+    <td class="lv">
+      <div><b class="s">2</b>One answerable empirical question. Each key concept has a variable that measures it, and you can say what that measure <b>misses</b>. You know your unit of analysis and your sample size.</div>
+      <div><b class="s">1</b>The question or the measurement is vague, or you haven't considered whether the variable captures the concept.</div>
+      <div><b class="s">0</b>No answerable question, or the data cannot address it.</div>
+    </td>
+  </tr>
+  <tr>
+    <td class="crit">Analytical choices &amp; execution<span>3 points · team · LO3, LO4</span></td>
+    <td class="lv">
+      <div><b class="s">3</b>The analysis fits the question type, is carried out correctly, and you can explain why you chose it over an alternative.</div>
+      <div><b class="s">2</b>Appropriate, but with one notable error or an unexplained choice.</div>
+      <div><b class="s">1</b>Poorly matched to the question, or major errors.</div>
+      <div><b class="s">0</b>No real analysis.</div>
+    </td>
+  </tr>
+  <tr>
+    <td class="crit">Interpretation &amp; evidentiary reasoning<span>3 points · team · LO1, LO6</span></td>
+    <td class="lv">
+      <div><b class="s">3</b>Conclusions follow from the results. You state the size and direction of the main finding, report uncertainty where relevant, and separate what the evidence <b>shows</b> from what it <b>does not establish</b>.</div>
+      <div><b class="s">2</b>Mostly follows, with some overreach (causal language for a correlation; "proves" from a single sample).</div>
+      <div><b class="s">1</b>The conclusion does not follow from the results, or major overclaiming.</div>
+      <div><b class="s">0</b>No interpretation.</div>
+    </td>
+  </tr>
+  <tr>
+    <td class="crit">Limitations &amp; alternative explanations<span>2 points · team · LO1, LO4</span></td>
+    <td class="lv">
+      <div><b class="s">2</b>A <b>specific</b> alternative explanation and a <b>specific</b> measurement or data limitation, and how each would change the conclusion (strengthen, weaken, or reverse it).</div>
+      <div><b class="s">1</b>Generic limits only: "small sample," "correlation isn't causation," "more data would help."</div>
+      <div><b class="s">0</b>None.</div>
+    </td>
+  </tr>
+  <tr class="ind">
+    <td class="crit">Individual command &amp; defense<span>4 points · <b>each of you</b> · LO1-6, incl. LO5 (AI)</span></td>
+    <td class="lv">
+      <div><b class="s">4</b>Accurate answers about <b>any</b> part of the project, including your partner's, with little prompting.</div>
+      <div><b class="s">3</b>Solid, with minor gaps.</div>
+      <div><b class="s">2</b>Can explain only your own part, or needs heavy prompting.</div>
+      <div><b class="s">1</b>Little command of the project.</div>
+      <div><b class="s">0</b>Cannot answer.</div>
+      <div style="padding-left:0;text-indent:0;margin-top:3px" class="note">You're responsible for explaining anything AI helped produce, and code or text that nobody on the team can explain counts against this score.</div>
+    </td>
+  </tr>
+  <tr>
+    <td class="crit">Communication<span>1 point · team · LO6</span></td>
+    <td class="lv">
+      <div><b class="s">1</b>Easy to follow: title and claim up front, labeled figures with units, a takeaway sentence for each figure, readable from a few steps back.</div>
+      <div><b class="s">0.5</b>Followable, with effort.</div>
+      <div><b class="s">0</b>Disorganized.</div>
+    </td>
+  </tr>
+  <tr class="total"><td>Total</td><td>15 points: 11 shared by the team, and 4 scored for each of you, so partners can get different totals.</td></tr>
+</table>
+
+<p class="note" style="margin-top:8px"><b>What isn't graded:</b> technical complexity, how surprising or "significant" your result is, or polish. A simple analysis you can fully defend will score better than a sophisticated one you can't, and a null or messy result, reported honestly, can get full marks. Every number on your poster has to come from your own R output.</p>
+
+<section class="page2">
+<header>
+  <h1>Preparing for the Defense</h1>
+  <div class="meta">Full guide: jamesbisbee.com/DS1000_F2026/<br>Project/defense_rubric.html</div>
+</header>
+
+<h2>The argument the grader is following</h2>
+<table class="chain">
+  <tr><th></th><th>Step (poster section)</th><th>You should be able to say, without notes</th></tr>
+  <tr><td>1</td><td>What are you trying to learn?</td><td>Your question in one sentence, and whether it is descriptive, relational/causal, or predictive.</td></tr>
+  <tr><td>2</td><td>How did you turn that question into data?</td><td>"We measure ___ with ___, which misses ___." One row of your data, and your <i>n</i>.</td></tr>
+  <tr><td>3</td><td>What did you do?</td><td>Why this comparison or model rather than another, and how each figure was produced.</td></tr>
+  <tr><td>4</td><td>What did you find?</td><td>How big the result is, in units, which direction, and how sure you are.</td></tr>
+  <tr><td>5</td><td>What else could explain it?</td><td>The confounder you'd most worry about, <b>by name</b>, and which way it would push the result.</td></tr>
+  <tr><td>6</td><td>What does the evidence warrant believing?</td><td>"Our evidence shows ___. It does not establish ___."</td></tr>
+</table>
+
+<h2>Questions you may be asked</h2>
+<div class="cols">
+  <ul>
+    <li>What is one row of your data? Why that unit?</li>
+    <li>How does this variable measure the idea? What would make it a bad measure?</li>
+    <li>What did you drop, filter, or recode? How many observations are left?</li>
+    <li>Walk me through this figure: axes, units, takeaway.</li>
+    <li><i>(To whoever didn't make it)</i> How was this figure produced?</li>
+  </ul>
+  <ul>
+    <li>Is that difference big? How sure are you?</li>
+    <li>What is the most plausible alternative explanation? What would change your conclusion?</li>
+    <li>What does your evidence <b>not</b> show? Would you tell a decision-maker to act on it?</li>
+    <li>Which part did AI help with, and how did you check it?</li>
+    <li>If I changed this filter, threshold, or variable, what would happen?</li>
+  </ul>
+</div>
+
+<h2>Your files on the monitor</h2>
+<p>What you submit by <b>12/05, 11:59 PM</b> is exactly what appears on the screen. Submit the poster as a <b>landscape PDF</b> with a clear name (e.g. <code>team12_poster.pdf</code>). An optional extension (slides, explainer, app) must be a <b>single file that opens offline</b> on a computer that isn't yours. If an extension fails on the day, you present from the poster with no penalty.</p>
+
+<h2>Self-check: each teammate, on your own, without notes</h2>
+<ul class="check">
+  <li>I can state our question and our one-sentence claim from memory.</li>
+  <li>I know what one row of our data is, our <i>n</i>, and what each key variable misses.</li>
+  <li>I can explain <b>every</b> figure on the poster, including the ones I didn't make: axes, units, takeaway.</li>
+  <li>I can explain why we chose this analysis over one alternative.</li>
+  <li>I can state how big our main result is, and how sure we are.</li>
+  <li>I can name our most plausible alternative explanation and say which way it would push the result.</li>
+  <li>I can say what our evidence does <b>not</b> show.</li>
+  <li>I can explain anything AI helped us write, and how we checked it.</li>
+  <li>Our team can do the walkthrough in 2 minutes.</li>
+</ul>
+
+<footer>On your day: arrive at 8:40 and be at your monitor 2 minutes before your time. Absent on your day? You get a 5-minute makeup in office hours; your partner presents as scheduled. Practice: EC 2 (12/04) and EC 3 (12/06).</footer>
+</section>
+
+</body>
+</html>

@@ -1,5 +1,5 @@
 ---
-title: "Project Workshop: Build It, Then Defend It"
+title: "Project Workshop"
 subtitle: "DS 1000"
 author: "Prof. Bisbee"
 output:
@@ -17,8 +17,6 @@ knitr::opts_chunk$set(fig.align='center',fig.width=9,fig.height=5,message=F,warn
 ```
 
 <style>
-.big { font-size: 130%; }
-.huge { font-size: 180%; }
 .small { font-size: 80%; }
 .timeline td:first-child { white-space: nowrap; font-weight: bold; }
 .qcols { columns: 2; column-gap: 40px; font-size: 88%; }
@@ -45,11 +43,9 @@ INSTRUCTOR NOTE:
   (NFGH/defense/prepare_booth_files.py). See NFGH/defense/README.md.
   "What Happens at Your Defense" assumes 5 monitors (rounds 8:50, 9:05, 9:20). With 4: rounds
   8:50, 9:05, 9:20, 9:35. With 3: 12-minute rounds from 8:50 (8:50, 9:02, 9:14, 9:26, 9:38).
-- Confirm the rule for the non-presenting day; edit "Two Days, Half Each".
+- Confirm the rule for the non-presenting day; edit "Defense Days".
 - Print the question-bank slide (one per team) for the mock defenses.
 -->
-
----
 
 # Where We Are
 
@@ -57,42 +53,38 @@ INSTRUCTOR NOTE:
 |:--|:--|
 | **12/02** (today) | Build your poster; first mock defense |
 | **12/04** | EC 2 due *(extra credit)* |
-| **12/05**, *11:59 PM* | **Poster (PDF) + any extension due on Brightspace** |
+| **12/05**, *11:59 PM* | **Poster (PDF) and any extension due on Brightspace** |
 | **12/06** | EC 3: Defense Rehearsal due *(extra credit)* |
-| **12/07, 12/09** | **Project defenses**: live, without AI |
+| **12/07, 12/09** | **Project defenses**, live and without AI |
 
-.big[
-Today's goal: a **working draft** of your poster, and one full **mock defense**.
-]
+By the end of today, you should have a working draft of your poster and have done one full mock defense.
 
 ---
 
-# Today
+# Plan for Today
 
 .timeline[
 | Time | Activity |
 |:--|:--|
-| 8:40-8:45 | Logistics: your defense day, monitor and time |
-| 8:45-9:15 | **Build**: poster from your Content Spec |
-| 9:15-9:45 | **Mock defenses** with another team |
-| 9:45-9:55 | **Debrief**: the question that gave you the most trouble |
+| 8:40-8:45 | Your defense day, monitor and time |
+| 8:45-9:15 | Build your poster from your Content Spec |
+| 9:15-9:45 | Mock defenses with another team |
+| 9:45-9:55 | Debrief: the question that gave you the most trouble |
 ]
 
 ---
 
-# Two Days, Half Each
+# Defense Days
 
-.big[
-Every team presents **once**: on **12/07** or on **12/09**.
-]
+Each team presents **once**, on **12/07** or **12/09**.
 
-- Your **day** is posted on **Brightspace** (Project Defenses), with a **monitor and time**; the times are final by **12/06**
-- Teams were split at random, balanced so each day has about the same number of students
-- On your day: arrive at **8:40**, be at your monitor **2 minutes before** your time, and stay until the end of class
-- On the other day: attendance is **optional**; come and watch other defenses if you'd like
+- Your **day, monitor and time** are posted on Brightspace (Project Defenses); the times will be final by **12/06**
+- Teams were split at random, so that each day has about the same number of students
+- On your day, arrive at **8:40**, be at your monitor **2 minutes before** your time, and stay until the end of class
+- On the other day, attendance is optional, and you're welcome to come and watch
 
 .small[
-Can't make your assigned day for a documented reason? Email me **by 12/04**. A team member who is absent on the team's day gets a 5-minute makeup in office hours; the team does not reschedule.
+If you can't make your assigned day for a documented reason, email me **by 12/04**. If one team member is absent on the team's day, that person gets a 5-minute makeup in office hours, and the rest of the team presents as scheduled.
 ]
 
 ---
@@ -102,68 +94,60 @@ Can't make your assigned day for a documented reason? Email me **by 12/04**. A t
 .station[
 **10 minutes, at your monitor, with one grader**
 
-1. **Walkthrough (2 minutes).** Question → data → what you did → what you found → what else could explain it → what the evidence warrants
-2. **Questions by name (the rest of the time).** Each of you is asked about **any** part of the project, including the parts your partner built
+1. **Walkthrough (2 minutes):** question, data, what you did, what you found, what else could explain it, and what the evidence supports
+2. **Questions (the rest of the time):** each of you is asked by name about **any** part of the project, including the parts your partner built
 3. The grader moves on when time is up, whether or not you've finished
 ]
 
-Five monitors run at once, in rounds starting at **8:50**, **9:05** and **9:20**. When you're not presenting, watch the other monitors.
+Five monitors run at once, in rounds starting at **8:50**, **9:05** and **9:20**. When you're not presenting, you can watch the other monitors.
 
-.big[
-11 points are scored for the team; **4 points are yours alone**: can *you* explain and defend any part of the project?
-]
-
-Every score level, the questions you may be asked, and a self-check: **[How You Will Be Graded](https://www.jamesbisbee.com/DS1000_F2026/Project/defense_rubric.html)**
+The team criteria are worth 11 points. The other 4 are scored for each of you individually, based on how well you can explain and defend any part of the project. Every score level, the questions you may be asked and a self-check are in **[How You Will Be Graded](https://www.jamesbisbee.com/DS1000_F2026/Project/defense_rubric.html)**.
 
 ---
 
-# The Room
+# Your Files on the Monitor
 
-.big[
-**Every team presents on a monitor.** We load your files from **Brightspace**; you don't need a laptop.
-]
+We load your files from **Brightspace** onto the booth laptop, so you don't need to bring a laptop.
 
-- What you submit by **12/05, 11:59 PM** is exactly what appears on the monitor. **Name your files clearly** (e.g. `team12_poster.pdf`) and submit only the final version
-- Built slides or an interactive version? Submit it too, as a **single file that works offline**. It will be loaded next to your poster
-- Design for a monitor: **16:9** or landscape, readable from a few steps back, a way back to the overview from anywhere
-- Your poster PDF is the backup for everything. If an extension won't open, you present from the poster with **no penalty**
+- What you submit by **12/05, 11:59 PM** is what appears on the monitor. Name your files clearly (e.g. `team12_poster.pdf`) and submit only the final version
+- If you built slides or an interactive version, submit that too, as a **single file that works offline**. We'll load it next to your poster
+- Design for a monitor: **16:9** or landscape, readable from a few steps back, with a way back to the overview from anywhere
+- If an extension won't open, you present from the poster PDF with no penalty
 
 ---
 
 # Build (30 min)
 
-Start from your Content Spec. **The spec is the source of truth**; the poster only rearranges it.
+Start from your Content Spec. The poster should rearrange what's in the spec rather than add new content.
 
-Check before you stop:
+Before you stop, check that:
 
 - ☐ The first view shows the **title, your one-sentence claim, and the key figure**
 - ☐ Every number on the poster appears in **your own R output**
 - ☐ Every figure has **axis labels with units** and a **takeaway sentence** in your words
 - ☐ Section 6 says what the evidence shows **and** what it does **not** establish
-- ☐ Readable from the back: put your draft on the projector and see
+- ☐ It's readable from a few steps back (try your draft on the projector)
 
 .small[
-Finished early? Start an extension (slides or an interactive version), or run the Project Builder's defense drill.
+If you finish early, start an extension (slides or an interactive version) or run the defense drill in the [DS 1000 Project Builder](https://chatgpt.com/plugins/Plugin_dfdbafdb0ebc8191869a4b5dfc67507a).
 ]
 
 ---
 
 # Mock Defenses (30 min)
 
-Pair up with the team whose number is next to yours: **1 & 2, 3 & 4, 5 & 6, …, 21 & 22, 24 & 25**; **26, 27 & 28** form a group of three.
+Pair up with the team whose number is next to yours: **1 & 2, 3 & 4, 5 & 6, …, 21 & 22, 24 & 25**. Teams **26, 27 and 28** form a group of three.
 
 | Minutes | Team A | Team B |
 |:--|:--|:--|
-| 0-3 | **Walkthrough** with your draft | Listens; picks questions |
-| 3-8 | Answers **by name** | Asks from the question bank, **each person by name** |
+| 0-3 | Walkthrough with your draft | Listens and picks questions |
+| 3-8 | Answers by name | Asks from the question bank, each person by name |
 | 8-15 | *Swap* | |
 
-.big[
-Ask each person about the part they **didn't** build. That is what the grader will do.
-]
+When you ask questions, ask each person about the part they **didn't** build, since that's what the grader will do.
 
 .small[
-Time left? Re-pair with another team and repeat.
+If there's time left, pair up with another team and do it again.
 ]
 
 ---
@@ -193,7 +177,7 @@ Time left? Re-pair with another team and repeat.
 - What is the most plausible alternative explanation?
 - What would change your conclusion?
 
-#### Warrant
+#### What the evidence supports
 - What does your evidence **not** show?
 - Would you tell a decision-maker to act on this?
 ]
@@ -204,24 +188,17 @@ Time left? Re-pair with another team and repeat.
 
 As a team, write down:
 
-1. The **one question** that gave you the most trouble
-2. **Who** will fix that part, and **how** (a new figure? a clearer sentence in Section 5 or 6?)
-3. Whether every teammate can explain **every figure**, including ones they didn't make
-
-.big[
-If someone can't, that's the most valuable thing to fix before 12/07.
-]
+1. The question that gave you the most trouble
+2. Who will work on that part before 12/07, and how (a new figure, or a clearer sentence in Section 5 or 6?)
+3. Whether every teammate can explain every figure, including the ones they didn't make. If not, that's the place to start
 
 ---
 
 # Before Your Defense
 
-- **12/05, 11:59 PM:** one teammate uploads the poster **PDF** (and any extension) to Brightspace
+- **12/05, 11:59 PM:** one teammate uploads the poster PDF (and any extension) to Brightspace
 - Export figures at print quality: `ggsave("fig1.png", width = 8, height = 5, dpi = 300)`
-- Every teammate reads the **whole** spec
-- Run the Project Builder's **defense drill** (EC 3 walks you through it)
-- Work through the self-check at the end of **[How You Will Be Graded](https://www.jamesbisbee.com/DS1000_F2026/Project/defense_rubric.html)**, each of you on your own
-
-.big[
-At the defense, there is **no AI**. Everything you say has to come from you.
-]
+- Every teammate reads the whole spec
+- Run the defense drill in the [DS 1000 Project Builder](https://chatgpt.com/plugins/Plugin_dfdbafdb0ebc8191869a4b5dfc67507a) (EC 3 walks you through it)
+- Each of you goes through the self-check at the end of **[How You Will Be Graded](https://www.jamesbisbee.com/DS1000_F2026/Project/defense_rubric.html)**
+- There's no AI at the defense, so practice answering questions without it

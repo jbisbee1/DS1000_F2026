@@ -71,7 +71,7 @@ Answer each question about your own project in two or three sentences, the way y
 
 ## 9. Run a Defense Drill
 
-Open the Project Builder, give it your pair's current Content Spec, and choose **"Run a defense drill on our project."** Answer at least five of its questions.
+Open the [DS 1000 Project Builder](https://chatgpt.com/plugins/Plugin_dfdbafdb0ebc8191869a4b5dfc67507a), give it your pair's current Content Spec, and choose **"Run a defense drill on our project."** Answer at least five of its questions.
 
 Paste the **one exchange you handled worst**: the question, your answer, and what the Builder said was missing.
 

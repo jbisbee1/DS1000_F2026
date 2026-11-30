@@ -22,10 +22,10 @@ h1.title { border: 0; font-size: 2.2em; }
 .lo { display: inline-block; font-size: 0.8em; background: #23373b; color: #fff; border-radius: 4px; padding: 1px 6px; margin-right: 4px; }
 </style>
 
-<p class="lead">The defense asks one thing: <b>can you take a question of your own from start to finish, and defend every step without help?</b> That is the whole course in one conversation. This page explains exactly how it is scored, which parts of the semester each score draws on, and how to prepare.</p>
+<p class="lead">At the defense, your team walks a grader through your project, from your question to your conclusion, and then answers questions about each step without help. This page explains how the defense is scored, which parts of the semester each criterion draws on, and how to prepare. A one-page <a href="defense_rubric_handout.pdf">printable version</a> summarizes it.</p>
 
 <div class="box">
-**The defense in brief.** Your team presents **once**, on 12/07 or 12/09, at an assigned monitor and time (see Brightspace). Your poster is loaded from your Brightspace submission. One grader, **10 minutes**: a **2-minute walkthrough** by the team, then **questions to each of you by name**, about any part of the project. **No AI, no notes** beyond what is on your poster.
+**The defense in brief.** Your team presents **once**, on 12/07 or 12/09, at an assigned monitor and time (see Brightspace). Your poster is loaded from your Brightspace submission. One grader, **10 minutes**: a **2-minute walkthrough** by the team, then **questions to each of you by name**, about any part of the project. You can't use AI or notes, apart from what's on your poster.
 </div>
 
 # The score at a glance
@@ -36,17 +36,17 @@ h1.title { border: 0; font-size: 2.2em; }
 | [Analytical choices & execution](#analysis) | 3 | Team | Does your analysis fit the question, and was it done correctly? |
 | [Interpretation & evidentiary reasoning](#interpretation) | 3 | Team | Do your conclusions follow from your results, and no further? |
 | [Limitations & alternative explanations](#limits) | 2 | Team | What else could explain your result, and what would change your mind? |
-| [Individual command & defense](#individual) | **4** | **You alone** | Can *you* explain and defend any part of the project, including parts you didn't build? |
+| [Individual command & defense](#individual) | **4** | **Each of you** | Can *you* explain and defend any part of the project, including parts you didn't build? |
 | [Communication](#communication) | 1 | Team | Is the argument easy to follow? |
 | **Total** | **15** | | |
 
-Team criteria (11 points) are the same for everyone on the team. The individual criterion (4 points) is yours alone: two partners on the same project can receive different totals.
+The team criteria (11 points) are the same for everyone on the team. The individual criterion (4 points) is scored separately for each of you, so partners on the same project can get different totals.
 
-**What is _not_ graded:** technical complexity, how "significant" or surprising your result is, or how polished the design is. A simple analysis you can fully defend beats a sophisticated one you can't. A null or messy result, honestly reported, can earn full marks.
+**What isn't graded:** technical complexity, how "significant" or surprising your result is, or how polished the design is. A simple analysis you can fully defend will score better than a sophisticated one you can't, and a null or messy result, reported honestly, can get full marks.
 
 # The argument the grader is following
 
-Every question you'll be asked is somewhere on this chain. It is the same chain we used all semester, from the first lecture ("How do we know what's true?") to the last Evidence Debate.
+The grader's questions follow the same chain of steps we've used all semester, from the first lecture to the last Evidence Debate.
 
 | Step | Your poster section | Criterion | Where you practiced it |
 |:--|:--|:--|:--|
@@ -63,7 +63,7 @@ Every question you'll be asked is somewhere on this chain. It is the same chain 
 
 <span class="lo">LO1</span><span class="lo">LO2</span> Interrogate empirical claims; translate questions into data problems.
 
-Can the grader tell exactly what you're asking, and do the variables you chose actually capture the ideas in that question?
+This criterion is about whether the grader can tell exactly what you're asking, and whether your variables capture the ideas in your question.
 
 <div class="lv">
 | Score | What it looks like |
@@ -80,7 +80,7 @@ Can the grader tell exactly what you're asking, and do the variables you chose a
 - How does this variable measure [your concept]? What would make it a bad measure?
 - What did you drop, filter, or recode, and how many observations are left?
 
-**Prepare by** saying your question in one sentence without reading it. For each concept, finish the sentence "We measure ___ with ___, which misses ___." Know your *n*.
+**To prepare,** practice saying your question in one sentence without reading it. For each concept, finish the sentence "We measure ___ with ___, which misses ___," and know your *n*.
 
 **Course connections:** concepts → variables and units of analysis (Lectures 2-4); what a text measure such as sentiment captures and misses, if you use text (Lectures 17-18).
 
@@ -90,7 +90,7 @@ Can the grader tell exactly what you're asking, and do the variables you chose a
 
 <span class="lo">LO3</span><span class="lo">LO4</span> Select and justify analytical approaches; conduct and evaluate data analyses.
 
-Does the comparison, figure, or model fit your type of question, and was it carried out correctly?
+This criterion is about whether your comparison, figure or model fits your type of question, and whether it was carried out correctly.
 
 <div class="lv">
 | Score | What it looks like |
@@ -108,7 +108,7 @@ Does the comparison, figure, or model fit your type of question, and was it carr
 - *(To whoever didn't make it)* How was this figure produced?
 - What choice did you make between alternatives, and why?
 
-**Prepare by** checking your method against your question type:
+**To prepare,** check your method against your question type:
 
 | If your question is… | You should be able to explain… | From |
 |:--|:--|:--|
@@ -127,7 +127,7 @@ Does the comparison, figure, or model fit your type of question, and was it carr
 
 <span class="lo">LO1</span><span class="lo">LO6</span> Interrogate empirical claims; communicate evidence responsibly.
 
-This is the heart of the course: does your conclusion say **exactly as much as your evidence supports**, and no more?
+This criterion is about whether your conclusion says as much as your evidence supports and no more, which is what we practiced in every Evidence Debate.
 
 <div class="lv">
 | Score | What it looks like |
@@ -145,7 +145,7 @@ This is the heart of the course: does your conclusion say **exactly as much as y
 - What does your evidence **not** show?
 - Would you tell a decision-maker to act on this? Why or why not?
 
-**Prepare by** writing your Section 6 as two sentences: "Our evidence shows ___. It does not establish ___." Then check every word on your poster that implies causation (*causes, drives, leads to, effect of, because*) and keep it only if your design supports it.
+**To prepare,** write your Section 6 as two sentences: "Our evidence shows ___. It does not establish ___." Then check every word on your poster that implies causation (*causes, drives, leads to, effect of, because*) and keep it only if your design supports it.
 
 **Course connections:** confidence statements and what they justify (Unit 3); prediction is not explanation, so a strong predictor is not a cause (Unit 4); calibrated verdicts in every Evidence Debate.
 
@@ -155,7 +155,7 @@ This is the heart of the course: does your conclusion say **exactly as much as y
 
 <span class="lo">LO1</span><span class="lo">LO4</span> Interrogate empirical claims; conduct and evaluate data analyses.
 
-Can you attack your own result as hard as a skeptical classmate would?
+This criterion is about whether you can identify the strongest challenges to your own result, the way a skeptical classmate would.
 
 <div class="lv">
 | Score | What it looks like |
@@ -171,7 +171,7 @@ Can you attack your own result as hard as a skeptical classmate would?
 - What did you do about it? If nothing, what would you do?
 - What would change your conclusion?
 
-**Prepare by** naming the confounder you'd most worry about **by name** (not "other factors") and the direction it would push your result. EC 2 walks you through checking one.
+**To prepare,** name the confounder you'd worry about most (a specific variable, not "other factors") and the direction it would push your result. EC 2 walks you through checking one.
 
 **Course connections:** "What else could explain it?" (Lecture 7); sampling and measurement uncertainty (Unit 3); how data and AI systems produce misleading claims (Lecture 19).
 
@@ -181,7 +181,7 @@ Can you attack your own result as hard as a skeptical classmate would?
 
 <span class="lo">LO1-6</span><span class="lo">LO5</span> All objectives, and critically using AI as an analytical tool.
 
-The grader will direct questions to **each of you by name**, often about the part your partner built. This is the largest single criterion, and the only one that is yours alone.
+The grader will ask **each of you questions by name**, often about the part your partner built. This is the largest criterion, and the only one scored separately for each of you.
 
 <div class="lv">
 | Score | What it looks like |
@@ -193,15 +193,15 @@ The grader will direct questions to **each of you by name**, often about the par
 | 0 | Cannot answer. |
 </div>
 
-**AI and the defense.** AI was expected while you built the project. At the defense there is none, and you are responsible for everything AI helped produce. Expect questions like:
+**AI and the defense.** You were expected to use AI while building the project. There's no AI at the defense, and you're responsible for explaining anything it helped produce. You may be asked questions like:
 
 - Which part did AI help with, and how did you check that it was right?
 - What does this line of code / this step of the analysis do?
 - If I changed [a filter, a threshold, a variable], what would happen to your result?
 
-If AI wrote code or text that nobody on the team can explain, that counts against you here.
+Code or text that AI wrote and nobody on the team can explain counts against this score.
 
-**Prepare by** having each partner explain the *other* partner's figures out loud. Answer the eight questions in EC 3 on your own, and run the Project Builder's defense drill.
+**To prepare,** have each partner explain the other partner's figures out loud. Answer the eight questions in EC 3 on your own, and run the Project Builder's defense drill.
 
 ---
 
@@ -217,7 +217,7 @@ If AI wrote code or text that nobody on the team can explain, that counts agains
 | 0 | Disorganized. |
 </div>
 
-**Prepare by** timing your walkthrough: **2 minutes**, covering all six steps of the chain. Practice it, so the grader's 8 minutes of questions start on time.
+**To prepare,** time your walkthrough. It should take **2 minutes** and cover all six steps of the chain, so that the grader's 8 minutes of questions start on time.
 
 ---
 
@@ -243,7 +243,7 @@ Each teammate, on your own, without notes:
 - [ ] I can explain **every** figure on the poster, including the ones I didn't make: axes, units, takeaway.
 - [ ] I can explain why we chose this analysis over one alternative.
 - [ ] I can state how big our main result is, and how sure we are.
-- [ ] I can name our most plausible alternative explanation, specifically, and say which way it would push the result.
+- [ ] I can name our most plausible alternative explanation and say which way it would push the result.
 - [ ] I can say what our evidence does **not** show.
 - [ ] I can explain anything AI helped us write, and how we checked it.
 - [ ] Our team can do the walkthrough in 2 minutes.

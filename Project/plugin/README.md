@@ -21,6 +21,7 @@ ds1000-project-builder.zip          the same folder, zipped, for uploading
 - Mentions of Canvas and Code Interpreter are softened to "if available," because OpenAI's docs don't say which tools plugins get. If file downloads aren't available, it gives the full file contents in a code block instead.
 - One line added: it stays in this role for the rest of the conversation once a team starts.
 - "Project Builder GPT" is now "Project Builder" in the reference copies. The originals in `../gpt/` are unchanged.
+- Updated for the monitor (booth) defenses: the poster is a 16:9 landscape PDF (13.33×7.5 in) shown on a monitor, nothing is printed, and extensions must be single offline HTML or PDF files because the booth laptops don't run R. The print rules and the 48×36 default are replaced by screen rules in `format_recipes.md`. The `../gpt/` copies still describe printed posters.
 
 ## Setting it up (based on OpenAI's documentation; I haven't been able to try it myself)
 
