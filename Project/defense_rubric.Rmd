@@ -1,0 +1,253 @@
+---
+title: "Project Defense: How You Will Be Graded"
+subtitle: "DS 1000 · Fall 2026"
+author: "Prof. Bisbee"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+    toc_depth: 2
+---
+
+<style>
+body { max-width: 980px; }
+.lead { font-size: 1.12em; }
+.box { border-left: 4px solid #eb811b; background: #fdf3e7; padding: 10px 16px; margin: 14px 0; }
+.navy { border-left-color: #23373b; background: #eef1f2; }
+table { font-size: 0.95em; }
+td, th { vertical-align: top; padding: 6px 10px !important; }
+.lv td:first-child, .lv th:first-child { width: 70px; white-space: nowrap; font-weight: bold; }
+h1 { margin-top: 1.6em; border-bottom: 2px solid #eb811b; padding-bottom: 4px; font-size: 1.7em; }
+h1.title { border: 0; font-size: 2.2em; }
+.lo { display: inline-block; font-size: 0.8em; background: #23373b; color: #fff; border-radius: 4px; padding: 1px 6px; margin-right: 4px; }
+</style>
+
+<p class="lead">The defense asks one thing: <b>can you take a question of your own from start to finish, and defend every step without help?</b> That is the whole course in one conversation. This page explains exactly how it is scored, which parts of the semester each score draws on, and how to prepare.</p>
+
+<div class="box">
+**The defense in brief.** Your team presents **once**, on 12/07 or 12/09, at an assigned monitor and time (see Brightspace). Your poster is loaded from your Brightspace submission. One grader, **10 minutes**: a **2-minute walkthrough** by the team, then **questions to each of you by name**, about any part of the project. **No AI, no notes** beyond what is on your poster.
+</div>
+
+# The score at a glance
+
+| Criterion | Points | Scored for | The question behind it |
+|:--|--:|:--|:--|
+| [Question, concepts & evidence](#question) | 2 | Team | Is there a clear question, and do your data actually measure it? |
+| [Analytical choices & execution](#analysis) | 3 | Team | Does your analysis fit the question, and was it done correctly? |
+| [Interpretation & evidentiary reasoning](#interpretation) | 3 | Team | Do your conclusions follow from your results, and no further? |
+| [Limitations & alternative explanations](#limits) | 2 | Team | What else could explain your result, and what would change your mind? |
+| [Individual command & defense](#individual) | **4** | **You alone** | Can *you* explain and defend any part of the project, including parts you didn't build? |
+| [Communication](#communication) | 1 | Team | Is the argument easy to follow? |
+| **Total** | **15** | | |
+
+Team criteria (11 points) are the same for everyone on the team. The individual criterion (4 points) is yours alone: two partners on the same project can receive different totals.
+
+**What is _not_ graded:** technical complexity, how "significant" or surprising your result is, or how polished the design is. A simple analysis you can fully defend beats a sophisticated one you can't. A null or messy result, honestly reported, can earn full marks.
+
+# The argument the grader is following
+
+Every question you'll be asked is somewhere on this chain. It is the same chain we used all semester, from the first lecture ("How do we know what's true?") to the last Evidence Debate.
+
+| Step | Your poster section | Criterion | Where you practiced it |
+|:--|:--|:--|:--|
+| What are you trying to learn? | 1. Question | Question, concepts & evidence | Unit 1 |
+| How did you turn that question into data? | 2. From question to data | Question, concepts & evidence | Units 1, 5 |
+| What did you do? | 3. What we did | Analytical choices & execution | Units 2-4 |
+| What did you find? | 4. What we found | Analysis; Interpretation | Units 2-4 |
+| What else could explain it? | 5. What else could explain it | Limitations & alternatives | Units 2, 3 |
+| What does the evidence warrant believing? | 6. What the evidence warrants | Interpretation | Every Evidence Debate |
+
+---
+
+# Question, concepts & evidence (2 points) {#question}
+
+<span class="lo">LO1</span><span class="lo">LO2</span> Interrogate empirical claims; translate questions into data problems.
+
+Can the grader tell exactly what you're asking, and do the variables you chose actually capture the ideas in that question?
+
+<div class="lv">
+| Score | What it looks like |
+|:--|:--|
+| 2 | One answerable empirical question. Each key concept has a variable that measures it, and you can say what that measure **misses**. You know your unit of analysis and your sample size. |
+| 1 | The question or the measurement is vague, or you haven't thought about whether the variable really captures the concept. |
+| 0 | No answerable question, or the data cannot address it. |
+</div>
+
+**You might be asked**
+
+- What are you trying to learn, in one sentence? Is it descriptive, relational/causal, or predictive?
+- What is one row of your data? Why that unit?
+- How does this variable measure [your concept]? What would make it a bad measure?
+- What did you drop, filter, or recode, and how many observations are left?
+
+**Prepare by** saying your question in one sentence without reading it. For each concept, finish the sentence "We measure ___ with ___, which misses ___." Know your *n*.
+
+**Course connections:** concepts → variables and units of analysis (Lectures 2-4); what a text measure such as sentiment captures and misses, if you use text (Lectures 17-18).
+
+---
+
+# Analytical choices & execution (3 points) {#analysis}
+
+<span class="lo">LO3</span><span class="lo">LO4</span> Select and justify analytical approaches; conduct and evaluate data analyses.
+
+Does the comparison, figure, or model fit your type of question, and was it carried out correctly?
+
+<div class="lv">
+| Score | What it looks like |
+|:--|:--|
+| 3 | The analysis fits the question type, is carried out correctly, and you can explain why you chose it over an alternative. |
+| 2 | Appropriate, but with one notable error or an unexplained choice. |
+| 1 | Poorly matched to the question, or major errors. |
+| 0 | No real analysis. |
+</div>
+
+**You might be asked**
+
+- Why this comparison or model rather than another?
+- Walk me through this figure: what's on each axis, in what units, and what's the takeaway?
+- *(To whoever didn't make it)* How was this figure produced?
+- What choice did you make between alternatives, and why?
+
+**Prepare by** checking your method against your question type:
+
+| If your question is… | You should be able to explain… | From |
+|:--|:--|:--|
+| Descriptive | why this summary or distribution, and why this comparison group | Units 1-2 |
+| Relational | the shape and strength of the relationship, not just its direction | Unit 2 |
+| About a regression | what one coefficient means, in the units of your variables | Unit 3 |
+| Predictive | why you evaluated on **held-out** data, and how you compare to a simple baseline (e.g. always guessing the most common outcome) | Unit 4 |
+| A classifier | accuracy, sensitivity and specificity, and why you chose your threshold | Unit 4 |
+| Clustering | how you chose *k*, and why the groups are a description rather than proof of "types" | Unit 4 |
+
+**Course connections:** every number on your poster must come from **your own R output**. If you can't point to where a number came from, the grader will treat it as an error.
+
+---
+
+# Interpretation & evidentiary reasoning (3 points) {#interpretation}
+
+<span class="lo">LO1</span><span class="lo">LO6</span> Interrogate empirical claims; communicate evidence responsibly.
+
+This is the heart of the course: does your conclusion say **exactly as much as your evidence supports**, and no more?
+
+<div class="lv">
+| Score | What it looks like |
+|:--|:--|
+| 3 | Conclusions follow from the results. You state the size and direction of the main finding, report uncertainty where relevant, and clearly separate what the evidence **shows** from what it **does not establish**. |
+| 2 | Mostly follows, with some overreach (for example, causal language for a correlation, or "proves" for a single sample). |
+| 1 | The conclusion does not follow from the results, or major overclaiming. |
+| 0 | No interpretation. |
+</div>
+
+**You might be asked**
+
+- How big is the difference, and in what units? Is that big?
+- How sure are you? What tells you about uncertainty (a confidence interval, the sample size, a held-out evaluation)?
+- What does your evidence **not** show?
+- Would you tell a decision-maker to act on this? Why or why not?
+
+**Prepare by** writing your Section 6 as two sentences: "Our evidence shows ___. It does not establish ___." Then check every word on your poster that implies causation (*causes, drives, leads to, effect of, because*) and keep it only if your design supports it.
+
+**Course connections:** confidence statements and what they justify (Unit 3); prediction is not explanation, so a strong predictor is not a cause (Unit 4); calibrated verdicts in every Evidence Debate.
+
+---
+
+# Limitations & alternative explanations (2 points) {#limits}
+
+<span class="lo">LO1</span><span class="lo">LO4</span> Interrogate empirical claims; conduct and evaluate data analyses.
+
+Can you attack your own result as hard as a skeptical classmate would?
+
+<div class="lv">
+| Score | What it looks like |
+|:--|:--|
+| 2 | A **specific** alternative explanation and a **specific** measurement or data limitation, and how each would change the conclusion (strengthen, weaken, or reverse it). |
+| 1 | Generic limits only: "small sample," "correlation isn't causation," "more data would help." |
+| 0 | None. |
+</div>
+
+**You might be asked**
+
+- What is the most plausible alternative explanation for your result?
+- What did you do about it? If nothing, what would you do?
+- What would change your conclusion?
+
+**Prepare by** naming the confounder you'd most worry about **by name** (not "other factors") and the direction it would push your result. EC 2 walks you through checking one.
+
+**Course connections:** "What else could explain it?" (Lecture 7); sampling and measurement uncertainty (Unit 3); how data and AI systems produce misleading claims (Lecture 19).
+
+---
+
+# Individual command & defense (4 points) {#individual}
+
+<span class="lo">LO1-6</span><span class="lo">LO5</span> All objectives, and critically using AI as an analytical tool.
+
+The grader will direct questions to **each of you by name**, often about the part your partner built. This is the largest single criterion, and the only one that is yours alone.
+
+<div class="lv">
+| Score | What it looks like |
+|:--|:--|
+| 4 | Accurate answers about **any** part of the project, including your partner's, with little prompting. |
+| 3 | Solid, with minor gaps. |
+| 2 | Can explain only your own part, or needs heavy prompting. |
+| 1 | Little command of the project. |
+| 0 | Cannot answer. |
+</div>
+
+**AI and the defense.** AI was expected while you built the project. At the defense there is none, and you are responsible for everything AI helped produce. Expect questions like:
+
+- Which part did AI help with, and how did you check that it was right?
+- What does this line of code / this step of the analysis do?
+- If I changed [a filter, a threshold, a variable], what would happen to your result?
+
+If AI wrote code or text that nobody on the team can explain, that counts against you here.
+
+**Prepare by** having each partner explain the *other* partner's figures out loud. Answer the eight questions in EC 3 on your own, and run the Project Builder's defense drill.
+
+---
+
+# Communication (1 point) {#communication}
+
+<span class="lo">LO6</span> Communicate evidence responsibly.
+
+<div class="lv">
+| Score | What it looks like |
+|:--|:--|
+| 1 | The argument is easy to follow: title and claim up front, labeled figures with units, a takeaway sentence for each figure, readable from a few steps back. |
+| 0.5 | Followable, with effort. |
+| 0 | Disorganized. |
+</div>
+
+**Prepare by** timing your walkthrough: **2 minutes**, covering all six steps of the chain. Practice it, so the grader's 8 minutes of questions start on time.
+
+---
+
+# The learning objectives, and where the defense tests them
+
+| Course learning objective | Where it is scored |
+|:--|:--|
+| **LO1. Interrogate empirical claims:** identify the evidence a claim rests on, assess whether it supports the claim, recognize uncertainty and bias | Question; Interpretation; Limitations |
+| **LO2. Translate questions into data problems:** break a question into the data, variables, and comparisons needed to answer it | Question |
+| **LO3. Select and justify analytical approaches:** choose a method that fits the question and explain why | Analysis |
+| **LO4. Conduct and evaluate data analyses:** carry out the analysis in R and judge whether it answers the question | Analysis; Limitations |
+| **LO5. Critically use AI as an analytical tool:** use AI, then verify and take responsibility for what it produced | Individual command |
+| **LO6. Communicate evidence responsibly:** explain evidence clearly, with uncertainty and limits stated honestly | Interpretation; Communication |
+
+---
+
+# Self-check before your defense
+
+Each teammate, on your own, without notes:
+
+- [ ] I can state our question and our one-sentence claim from memory.
+- [ ] I know what one row of our data is, our *n*, and what each key variable misses.
+- [ ] I can explain **every** figure on the poster, including the ones I didn't make: axes, units, takeaway.
+- [ ] I can explain why we chose this analysis over one alternative.
+- [ ] I can state how big our main result is, and how sure we are.
+- [ ] I can name our most plausible alternative explanation, specifically, and say which way it would push the result.
+- [ ] I can say what our evidence does **not** show.
+- [ ] I can explain anything AI helped us write, and how we checked it.
+- [ ] Our team can do the walkthrough in 2 minutes.
+
+<div class="box navy">
+**Absent on your day?** You get a 5-minute makeup in office hours; your partner presents as scheduled. Questions about the rubric: ask on Campuswire or in office hours before 12/07.
+</div>

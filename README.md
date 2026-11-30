@@ -70,7 +70,7 @@ The course grade is based on the following components:
 - **Daily Quizzes (15 pts):** Approximately 20 very short, in-class checks occur at the end of instructional meetings. These assess the key reasoning from that day's lecture and activities and are completed without AI or internet access. Your **best 15 quizzes count, at 1 point each**.
 - **Unit Tests (40 pts):** Five in-class, case-based assessments ask you to integrate several skills on an unfamiliar empirical problem. **All five Unit Tests count, at 8 points each.** Unit Tests emphasize reasoning from claims to evidence rather than memorizing R syntax.
 - **Evidence Debates (25 pts):** Five structured evidence-adjudication exercises ask you to evaluate a factual claim as evidence is revealed, update your judgment, contribute to a team argument, and then submit an independent verdict about what the evidence actually supports. **All five Evidence Debates count, at 5 points each.**
-- **Project & Defense (15 pts):** You will be randomly assigned to a team of 3-4. Teams develop and defend an empirical claim using a question, appropriate data, analysis, and a calibrated conclusion. AI use is expected and encouraged during project development, but the grade is based primarily on a live, in-class poster-session defense where you explain and defend the full chain from question to evidence to conclusion. See the rubric below.
+- **Project & Defense (15 pts):** You work in a randomly assigned pair (with a few teams of three), formed at Evidence Debate 4. Teams develop and defend an empirical claim using a question, appropriate data, analysis, and a calibrated conclusion, and present it on a poster. AI use is expected and encouraged during project development, but the grade is based primarily on a live, in-class poster-session defense where you explain and defend the full chain from question to evidence to conclusion. See the rubric below.
 
 ### Homework: coached practice
 
@@ -127,7 +127,7 @@ Letter grades are determined as per the standard Vanderbilt grading system, repr
 
 The project is the culminating application of the course's recurring analytical workflow. Each team develops an empirical question, identifies and prepares appropriate evidence, conducts an analysis, evaluates competing explanations and limitations, and reaches a conclusion calibrated to what the evidence actually supports. The goal is not technical complexity for its own sake; a simple, well-justified analysis is stronger than a sophisticated analysis that does not answer the question.
 
-Defenses take place as an in-class poster session across two class periods (12/7 and 12/9). Each team presents at a station; the professor (and any TAs) circulate to grade each team over roughly 8-10 minutes: a short team walkthrough followed by individual Q&A directed at specific students by name. Everyone on the team must be able to explain and defend the *entire* project, not just their own piece.
+Each team builds a poster from its Content Spec and submits it as a PDF on Brightspace by **12/5 at 11:59 PM**; a slide deck or interactive version, built from the same content, is optional. Defenses take place in class across two class periods. Each team presents **once**, on 12/7 or 12/9, at an assigned monitor and time (posted on Brightspace); the submitted files are loaded onto the monitor, so no laptop is needed. Each defense lasts about 10 minutes with one grader (the professor or a TA): a 2-minute team walkthrough followed by individual Q&A directed at specific students by name. Everyone on the team must be able to explain and defend the *entire* project, not just their own piece.
 
 | Criterion | Points | Scored | What's being assessed |
 | --- | ---: | :--- | --- |
@@ -138,6 +138,8 @@ Defenses take place as an in-class poster session across two class periods (12/7
 | Individual command & defense | 4 | **Individual** | Can *this* student explain and defend any part of the project, including choices or analyses they did not personally implement? |
 | Communication | 1 | Team | Is the empirical argument clear, coherent, and easy to follow? |
 | **Total** | **15** | | |
+
+**[How you will be graded: the full student guide to this rubric](https://www.jamesbisbee.com/DS1000_F2026/Project/defense_rubric.html)** describes each score level, the questions you may be asked, and how to prepare.
 
 A strong defense should be able to move clearly through the full empirical argument: **What are you trying to learn? → How did you turn that question into data? → What did you do? → What did you find? → What else could explain it? → What does the evidence warrant believing?**
 
@@ -270,10 +272,10 @@ Most instructional meetings end with a short Daily Quiz on that day's lecture an
 | 11/16 | 23 | [Misleading Claims & What Stays Human](https://www.jamesbisbee.com/DS1000_F2026/Lectures/ds1000_lecture_19_slides_f2026.html#1) | How do data and AI systems produce misleading claims, and what should humans remain responsible for? | [HW 14](https://github.com/jbisbee1/DS1000_F2026/blob/main/Homeworks/ds1000_hw_14_f2026.Rmd) due | **Daily Quiz 19** |
 | 11/18 | 24 | **Unit 5 Assessment Day** | What should we believe when evidence itself is produced or interpreted by AI? | [Test 5 practice](https://github.com/jbisbee1/DS1000_F2026/blob/main/Homeworks/ds1000_hw_test5_practice_f2026.Rmd) (ungraded) | **Evidence Debate 5 + Unit Test 5** |
 | *11/23, 11/25* | | *Thanksgiving Break* | | | |
-| 11/30 | 25 | Project Development | Can your team build a defensible empirical argument from question to conclusion? | [EC 1](https://github.com/jbisbee1/DS1000_F2026/blob/main/Homeworks/ds1000_hw_ec1_f2026.Rmd) due 12/01 *(extra credit)* | |
-| 12/02 | 26 | Project Workshop | Can your team defend every step from question to conclusion? | [EC 2](https://github.com/jbisbee1/DS1000_F2026/blob/main/Homeworks/ds1000_hw_ec2_f2026.Rmd) due 12/04, [EC 3](https://github.com/jbisbee1/DS1000_F2026/blob/main/Homeworks/ds1000_hw_ec3_f2026.Rmd) due 12/06 *(extra credit)* | |
-| 12/07 | 27 | Project Defenses | Formulate, analyze, evaluate, and communicate your own empirical claim | | **Project Defense** |
-| 12/09 | 28 | Project Defenses | Formulate, analyze, evaluate, and communicate your own empirical claim | | **Project Defense** |
+| 11/30 | 25 | [Project Development](https://www.jamesbisbee.com/DS1000_F2026/Lectures/ds1000_project_development_slides_f2026.html#1) | Can your team build a defensible empirical argument from question to conclusion? | [EC 1](https://github.com/jbisbee1/DS1000_F2026/blob/main/Homeworks/ds1000_hw_ec1_f2026.Rmd) due 12/01 *(extra credit)* | |
+| 12/02 | 26 | [Project Workshop](https://www.jamesbisbee.com/DS1000_F2026/Lectures/ds1000_project_workshop_slides_f2026.html#1) | Can your team defend every step from question to conclusion? | [EC 2](https://github.com/jbisbee1/DS1000_F2026/blob/main/Homeworks/ds1000_hw_ec2_f2026.Rmd) due 12/04, [EC 3](https://github.com/jbisbee1/DS1000_F2026/blob/main/Homeworks/ds1000_hw_ec3_f2026.Rmd) due 12/06 *(extra credit)*; **poster PDF due 12/05** | |
+| 12/07 | 27 | Project Defenses (first half of teams) | Formulate, analyze, evaluate, and communicate your own empirical claim | | **Project Defense** |
+| 12/09 | 28 | Project Defenses (second half of teams) | Formulate, analyze, evaluate, and communicate your own empirical claim | | **Project Defense** |
 
 ### Recurring analytical workflow
 
