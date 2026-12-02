@@ -149,11 +149,15 @@ If a team member is absent on their defense day, they receive a 5-minute makeup 
 
 There are no individual extra-credit assignments in this course. The grading structure already provides flexibility for occasional missed or unsuccessful low-stakes work: only your best 10 Homework assignments and best 15 Daily Quizzes count toward your final grade. Any extra-credit opportunities offered to the class will be announced to and available to all students.
 
-**Project extra credit.** Three optional homeworks help you make progress on your final project. Each is worth up to **0.5 points**, added on top of your Homework grade (up to 1.5 points in total), and graded for completion and reasonable effort. Each student submits their own.
+**Homework extra credit (EC 1–3).** Three optional homeworks help you make progress on your final project. Each one counts as one homework assignment, so it can make up for a homework you missed. Your best 10 homework scores still count, at 0.5 points each. They are graded for completion and reasonable effort, like the other homeworks, and they don't count toward the final project. Each student submits their own.
 
 - [EC 1: From Sketch to Result](https://github.com/jbisbee1/DS1000_F2026/blob/main/Homeworks/ds1000_hw_ec1_f2026.Rmd) (due 12/01): run your analysis, compare it with your EDB 5 sketch, and update your Content Spec.
 - [EC 2: Stress-Test Your Result](https://github.com/jbisbee1/DS1000_F2026/blob/main/Homeworks/ds1000_hw_ec2_f2026.Rmd) (due 12/04): run one check of your strongest alternative explanation.
 - [EC 3: Defense Rehearsal](https://github.com/jbisbee1/DS1000_F2026/blob/main/Homeworks/ds1000_hw_ec3_f2026.Rmd) (due 12/06): answer the grader's questions on your own and drill with the [DS 1000 Project Builder](https://chatgpt.com/plugins/Plugin_dfdbafdb0ebc8191869a4b5dfc67507a).
+
+**Audience feedback (+1 on the Final Project).** On the defense day your team isn't presenting, fill out the [audience feedback form](https://github.com/jbisbee1/DS1000_F2026/blob/main/Project/audience_feedback_form.md) on Brightspace for at least two teams, before class ends. It's graded for completion. Teams see the feedback without your name, and it doesn't affect their grade.
+
+**Course evaluation (+2 on the Final Project).** Upload a screenshot to Brightspace showing your name and that your DS 1000 course evaluation is marked Completed, by Wednesday 12/09, 11:59 PM. Don't include anything you wrote in the evaluation, which stays anonymous.
 
 *[Back to ToC](#table-of-contents)*
 

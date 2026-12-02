@@ -1,6 +1,6 @@
 ---
 title: "Stress-Test Your Result"
-subtitle: "Project Extra Credit 2 (0.5 pts)"
+subtitle: "Homework Extra Credit 2 (counts as one homework)"
 author: "Prof. Bisbee"
 institute: "Vanderbilt University"
 date: "Due Friday 12/04, 11:59 PM"
@@ -15,7 +15,7 @@ knitr::opts_chunk$set(echo = TRUE, error = TRUE, warning = FALSE, message = FALS
 
 At the defense, a grader will ask: **"What else could explain this?"** The strongest answer is one you have already checked.
 
-This is extra credit: it adds up to 0.5 points on top of your Homework grade and is graded for completion and reasonable effort. You may use AI, your notes, your partner, and outside resources. Pairs may work together, but **each student submits their own file**, and Part III must be written on your own.
+This is optional. It counts as one homework assignment, so it can make up for a homework you missed. Your best 10 homework scores still count, at 0.5 points each. Like the other homeworks, it's graded for completion and reasonable effort, and it doesn't count toward the final project. You may use AI, your notes, your partner, and outside resources. Pairs may work together, but **each student submits their own file**, and Part III must be written on your own.
 
 **Submit on Brightspace:** this knitted file (.html) and your updated Content Spec (.md).
 

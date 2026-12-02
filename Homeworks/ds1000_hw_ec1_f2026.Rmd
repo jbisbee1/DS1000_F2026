@@ -1,6 +1,6 @@
 ---
 title: "From Sketch to Result"
-subtitle: "Project Extra Credit 1 (0.5 pts)"
+subtitle: "Homework Extra Credit 1 (counts as one homework)"
 author: "Prof. Bisbee"
 institute: "Vanderbilt University"
 date: "Due Tuesday 12/01, 11:59 PM (may be submitted any time before)"
@@ -15,7 +15,7 @@ knitr::opts_chunk$set(echo = TRUE, error = TRUE, warning = FALSE, message = FALS
 
 At EDB 5 your pair drew the figure you **expected** to find. Now you find out whether you were right.
 
-This is extra credit: it adds up to 0.5 points on top of your Homework grade and is graded for completion and reasonable effort. You may use AI, your notes, your partner, and outside resources, as with any homework. Pairs may work together, but **each student submits their own file**, and Part IV must be written on your own.
+This is optional. It counts as one homework assignment, so it can make up for a homework you missed. Your best 10 homework scores still count, at 0.5 points each. Like the other homeworks, it's graded for completion and reasonable effort, and it doesn't count toward the final project. You may use AI, your notes, your partner, and outside resources, as with any homework. Pairs may work together, but **each student submits their own file**, and Part IV must be written on your own.
 
 **Submit on Brightspace:** this knitted file (.html), your figure (.png), and your updated Content Spec (.md).
 

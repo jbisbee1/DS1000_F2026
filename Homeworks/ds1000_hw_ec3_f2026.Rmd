@@ -1,6 +1,6 @@
 ---
 title: "Defense Rehearsal"
-subtitle: "Project Extra Credit 3 (0.5 pts)"
+subtitle: "Homework Extra Credit 3 (counts as one homework)"
 author: "Prof. Bisbee"
 institute: "Vanderbilt University"
 date: "Due Sunday 12/06, 11:59 PM"
@@ -11,7 +11,7 @@ output: html_document
 
 At the defense, each of you is questioned **individually**, by name, about **any** part of the project, including the parts your partner built. Individual command is worth 4 of the 15 project points.
 
-This is extra credit: it adds up to 0.5 points on top of your Homework grade and is graded for completion and reasonable effort. **Do this one on your own.** You may use AI for Part II (it's how the Project Builder's defense drill works), but write every answer in Parts I and III yourself, without AI. You won't have AI at the defense.
+This is optional. It counts as one homework assignment, so it can make up for a homework you missed. Your best 10 homework scores still count, at 0.5 points each. Like the other homeworks, it's graded for completion and reasonable effort, and it doesn't count toward the final project. **Do this one on your own.** You may use AI for Part II (it's how the Project Builder's defense drill works), but write every answer in Parts I and III yourself, without AI. You won't have AI at the defense.
 
 **Submit on Brightspace:** this knitted file (.html).
 
